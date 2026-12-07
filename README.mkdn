@@ -1,37 +1,35 @@
-LineageOS
-===========
+RoccoOS
+=======
+
+RoccoOS is a custom Android ROM project: a fresh space for old devices.
+This repository is the manifest that pulls together everything needed to build it.
+
+The first release is **Nebula**, built on Android 7.1 (Nougat) for the Sony Xperia ZR (C5503, `dogo`).
 
 Getting started
 ---------------
 
-To get started with Android/LineageOS, you'll need to get
-familiar with [Repo](https://source.android.com/source/using-repo.html) and [Version Control with Git](https://source.android.com/source/version-control.html).
+You need a Linux build machine (or WSL2 with the source on the Linux filesystem),
+and some familiarity with [Repo](https://source.android.com/source/using-repo.html)
+and [Git](https://source.android.com/source/version-control.html).
 
-To initialize your local repository using the LineageOS trees, use a command like this:
+Initialize your local repository:
 ```
-repo init -u https://github.com/LineageOS/android.git -b cm-14.1 --git-lfs
+repo init -u https://github.com/RoccoOS-ROM/android.git -b cm-14.1 --git-lfs
 ```
-Then to sync up:
+Then sync:
 ```
 repo sync
 ```
-Please see the [LineageOS Wiki](https://wiki.lineageos.org/) for building instructions, by device.
 
-
-Submitting patches
-------------------
-Patches are always welcome! Please submit your patches via LineageOS Gerrit!
-
-Simply follow our guide on [how to submit patches](https://wiki.lineageos.org/submitting-patch-howto.html).
-
-To view the status of your and others' patches, visit [LineageOS Gerrit Code Review](https://review.lineageos.org/).
-
-
-Buildbot
+Building
 --------
 
-All supported devices are built weekly and periodically as changes are committed to ensure the source trees remain buildable.
+Build guides and device instructions will be published on the RoccoOS site:
+https://nordlydev.github.io/rocco/
 
-You can view the current build statuses at [LineageOS Buildkite](https://buildkite.com/lineageos).
+Credits
+-------
 
-Builds produced weekly by the buildbot can be downloaded from [LineageOS downloads](https://download.lineageos.org/).
+RoccoOS is based on the LineageOS and Android Open Source Projects.
+Thank you to everyone who contributed to them and to the Sony Xperia ZR device trees.
