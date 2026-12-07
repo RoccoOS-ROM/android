@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="rocco"
+          fetch="https://github.com/RoccoOS-ROM" />
+
+  <project name="android_device_sony_dogo"
+           path="device/sony/dogo"
+           remote="rocco"
+           revision="refs/heads/cm-14.1" />
+
+  <project name="android_device_sony_common-aosp"
+           path="device/sony/common-aosp"
+           remote="rocco"
+           revision="refs/heads/cm-14.1" />
+
+</manifest>
